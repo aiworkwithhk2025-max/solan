@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Luxe Salon | Elevate Your Beauty</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Navbar -->
+      <nav class="navbar glass">
+        <div class="container flex nav-content">
+          <a href="#" class="logo">
+            <i class="fa-solid fa-gem"></i> LUMINA LUXE
+          </a>
+          <ul class="flex nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#book" class="btn btn-primary">Book Now</a></li>
+          </ul>
+          <div class="mobile-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">Elevate Your Beauty Experience</h1>
+          <p class="hero-subtitle">Hair | Makeup | Skin | Bridal | Grooming</p>
+          <div class="flex hero-buttons">
+            <a href="#book" class="btn btn-primary">Book Appointment</a>
+            <a href="#services" class="btn btn-outline">View Services</a>
+          </div>
+        </div>
+        <div class="trust-stats">
+          <div class="stat-item">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5k+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">15+</span>
+            <span class="stat-label">Awards</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <div class="container grid about-grid">
+          <div class="about-img">
+            <img src="./public/stylist.png" alt="Senior Stylist" />
+          </div>
+          <div class="about-content">
+            <h2 class="section-title">About Lumina Luxe</h2>
+            <p class="section-desc" style="text-align: left; margin: 0 0 20px 0;">
+              Welcome to a sanctuary of beauty and elegance. At Lumina Luxe, we believe that true beauty illuminates from within. Our philosophy is rooted in providing a premium, personalized experience for every client.
+            </p>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">
+              With over a decade of excellence, our certified stylists and beauty experts use only the finest premium products to ensure you look and feel your absolute best.
+            </p>
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+              <div class="flex" style="gap: 10px;">
+                <i class="fa-solid fa-check text-primary"></i> <span>Premium Products</span>
+              </div>
+              <div class="flex" style="gap: 10px;">
+                <i class="fa-solid fa-check text-primary"></i> <span>Certified Stylists</span>
+              </div>
+              <div class="flex" style="gap: 10px;">
+                <i class="fa-solid fa-check text-primary"></i> <span>Luxury Ambience</span>
+              </div>
+              <div class="flex" style="gap: 10px;">
+                <i class="fa-solid fa-check text-primary"></i> <span>Hygiene First</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-desc">Experience our world-class treatments designed to rejuvenate and inspire.</p>
+          </div>
+          <div class="grid services-grid">
+            <div class="service-card glass">
+              <i class="fa-solid fa-scissors service-icon"></i>
+              <h3>Hair Services</h3>
+              <p>Precision haircuts, styling, coloring, and smoothening treatments.</p>
+              <a href="#contact" class="service-link">View Details</a>
+            </div>
+            <div class="service-card glass">
+              <i class="fa-solid fa-spa service-icon"></i>
+              <h3>Beauty & Spa</h3>
+              <p>Rejuvenating facials, cleanups, and waxing for smooth, glowing skin.</p>
+              <a href="#contact" class="service-link">View Details</a>
+            </div>
+            <div class="service-card glass">
+              <i class="fa-solid fa-wand-magic-sparkles service-icon"></i>
+              <h3>Makeup</h3>
+              <p>Professional party and bridal makeup to make your special day perfect.</p>
+              <a href="#contact" class="service-link">View Details</a>
+            </div>
+            <div class="service-card glass">
+              <i class="fa-solid fa-user-tie service-icon"></i>
+              <h3>Grooming</h3>
+              <p>Expert beard grooming, hair spa, and skin treatments for men.</p>
+              <a href="#contact" class="service-link">View Details</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Our Work</h2>
+            <p class="section-desc">A glimpse into our artistry and the smiles we create.</p>
+          </div>
+          <!-- Filter Buttons (Static for now) -->
+          <div class="flex" style="justify-content: center; gap: 15px; margin-bottom: 40px;">
+            <button class="btn btn-primary">All</button>
+            <button class="btn btn-outline">Hair</button>
+            <button class="btn btn-outline">Makeup</button>
+            <button class="btn btn-outline">Interior</button>
+          </div>
+          <div class="grid gallery-grid">
+            <div class="gallery-item">
+              <img src="./public/bridal.png" alt="Bridal Makeup" />
+              <div class="gallery-overlay">
+                <i class="fa-solid fa-heart text-primary" style="font-size: 2rem;"></i>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="./public/interior.png" alt="Salon Interior" />
+              <div class="gallery-overlay">
+                <i class="fa-solid fa-heart text-primary" style="font-size: 2rem;"></i>
+              </div>
+            </div>
+             <div class="gallery-item">
+              <img src="./public/stylist.png" alt="Expert Team" />
+              <div class="gallery-overlay">
+                <i class="fa-solid fa-heart text-primary" style="font-size: 2rem;"></i>
+              </div>
+            </div>
+             <div class="gallery-item">
+              <img src="./public/hero.png" alt="Ambience" />
+              <div class="gallery-overlay">
+                <i class="fa-solid fa-heart text-primary" style="font-size: 2rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Packages</h2>
+            <p class="section-desc">Exclusive packages tailored for your beauty needs.</p>
+          </div>
+          <div class="grid pricing-grid" style="gap: 30px;">
+            <div class="pricing-card glass">
+              <h3>Basic Glow</h3>
+              <div class="price">$199 <span>/ session</span></div>
+              <ul class="pricing-features">
+                <li><i class="fa-solid fa-check"></i> Haircut & Blowdry</li>
+                <li><i class="fa-solid fa-check"></i> Basic Facial</li>
+                <li><i class="fa-solid fa-check"></i> Manicure</li>
+              </ul>
+              <a href="#book" class="btn btn-outline">Book Now</a>
+            </div>
+            <div class="pricing-card glass popular">
+              <div class="popular-badge">MOST POPULAR</div>
+              <h3>Premium Luxe</h3>
+              <div class="price">$299 <span>/ session</span></div>
+              <ul class="pricing-features">
+                <li><i class="fa-solid fa-check"></i> Advanced Style Cut</li>
+                <li><i class="fa-solid fa-check"></i> Gold Facial</li>
+                <li><i class="fa-solid fa-check"></i> Mani-Pedi Spa</li>
+                <li><i class="fa-solid fa-check"></i> Hair Spa</li>
+              </ul>
+              <a href="#book" class="btn btn-primary">Book Now</a>
+            </div>
+            <div class="pricing-card glass">
+              <h3>Bridal Radiance</h3>
+              <div class="price">$599 <span>/ package</span></div>
+              <ul class="pricing-features">
+                <li><i class="fa-solid fa-check"></i> Complete Bridal Makeup</li>
+                <li><i class="fa-solid fa-check"></i> Pre-Bridal Skin Care</li>
+                <li><i class="fa-solid fa-check"></i> Draping & Styling</li>
+              </ul>
+              <a href="#book" class="btn btn-outline">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Book Appointment -->
+      <section id="book" class="book-section">
+        <div class="container">
+          <div class="book-form-container glass">
+            <h2 class="section-title text-center">Book Appointment</h2>
+            <p class="text-center" style="margin-bottom: 30px; color: var(--text-muted);">Reserve your spot today.</p>
+            <form id="bookingForm">
+              <div class="form-group">
+                <input type="text" class="form-input" placeholder="Your Name" required />
+              </div>
+              <div class="form-group grid" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+                <input type="tel" class="form-input" placeholder="Phone / WhatsApp" required />
+                <input type="email" class="form-input" placeholder="Email Address" />
+              </div>
+              <div class="form-group grid" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+                <select class="form-input">
+                   <option>Select Service</option>
+                   <option>Hair Services</option>
+                   <option>Makeup</option>
+                   <option>Skin Care</option>
+                   <option>Grooming</option>
+                </select>
+                <input type="datetime-local" class="form-input" required />
+              </div>
+              <div class="form-group">
+                <textarea class="form-input" placeholder="Special Requests or Message"></textarea>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Booking</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Map -->
+      <section id="contact">
+        <div class="container">
+          <div class="grid contact-grid">
+            <div class="contact-card glass">
+              <i class="fa-solid fa-location-dot contact-icon"></i>
+              <h3>Visit Us</h3>
+              <p class="text-muted">123 Luxury Lane, Beverly Hills<br>CA 90210, USA</p>
+            </div>
+            <div class="contact-card glass">
+              <i class="fa-solid fa-phone contact-icon"></i>
+              <h3>Call Us</h3>
+              <p class="text-muted">+1 (555) 123-4567<br>Mon-Sun: 10am - 8pm</p>
+            </div>
+            <div class="contact-card glass">
+              <i class="fa-solid fa-envelope contact-icon"></i>
+              <h3>Email Us</h3>
+              <p class="text-muted">info@luminaluxe.com<br>bookings@luminaluxe.com</p>
+            </div>
+          </div>
+          <!-- Google Maps Embed (Placeholder style) -->
+          <div class="glass" style="height: 400px; padding: 10px; border-radius: 16px;">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1508.8!2d-118.4!3d34.07!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDA0JzEyLjAiTiAxMTjCsDI0JzAwLjAiVw!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" 
+              width="100%" height="100%" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-block">
+              <a href="#" class="logo" style="margin-bottom: 20px;">
+                <i class="fa-solid fa-gem"></i> LUMINA LUXE
+              </a>
+              <p style="color: var(--text-muted);">
+                Where elegance meets radiance. Redefining your beauty experience with premium care and luxury.
+              </p>
+            </div>
+            <div class="footer-block">
+              <h4>Quick Links</h4>
+              <ul class="footer-links">
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-block">
+              <h4>Connect</h4>
+              <div class="flex" style="gap: 15px;">
+                <a href="#" class="btn-outline" style="border-radius: 50%; padding: 10px 14px;"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="btn-outline" style="border-radius: 50%; padding: 10px 14px;"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="btn-outline" style="border-radius: 50%; padding: 10px 14px;"><i class="fa-brands fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="copyright">
+            &copy; 2025 Lumina Luxe Salon. All Rights Reserved.
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
